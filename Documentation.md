@@ -1,1 +1,0 @@
-Welcome to the TabStrip wiki, it is currently under construction
